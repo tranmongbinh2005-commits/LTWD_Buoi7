@@ -1,0 +1,12 @@
+M:\ntd'\Lab05\DAL\bin\Debug\DAL.dll.config
+M:\ntd'\Lab05\DAL\bin\Debug\DAL.dll
+M:\ntd'\Lab05\DAL\bin\Debug\DAL.pdb
+M:\ntd'\Lab05\DAL\bin\Debug\EntityFramework.dll
+M:\ntd'\Lab05\DAL\bin\Debug\EntityFramework.SqlServer.dll
+M:\ntd'\Lab05\DAL\bin\Debug\EntityFramework.xml
+M:\ntd'\Lab05\DAL\bin\Debug\EntityFramework.SqlServer.xml
+M:\ntd'\Lab05\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+M:\ntd'\Lab05\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+M:\ntd'\Lab05\DAL\obj\Debug\DAL.csproj.Up2Date
+M:\ntd'\Lab05\DAL\obj\Debug\DAL.dll
+M:\ntd'\Lab05\DAL\obj\Debug\DAL.pdb
